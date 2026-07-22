@@ -1,0 +1,3 @@
+# LotWatch: Parking Occupancy Monitor - runtime dependency.
+# Pin matches the version the project was built and tested against.
+panda3d==1.10.16

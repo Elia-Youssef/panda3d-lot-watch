@@ -1,0 +1,4 @@
+_screens/
+__pycache__/
+*.py[cod]
+*.log
